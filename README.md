@@ -20,5 +20,5 @@
 
 **BONUS**
 
-I tried to auto fill the captcha but getting wrong captcha everytime using **pytesseract** in file (Auto_capta.py)
-Run the script(for auto capta)  -- python Auto_capta.py 
+1. I tried to auto fill the captcha but getting wrong captcha everytime using **pytesseract** in file (Auto_capta.py)
+2. Run the script(for auto capta)  -- python Auto_capta.py 
