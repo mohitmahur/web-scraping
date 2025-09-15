@@ -12,7 +12,7 @@
 
 **How to run:**
 
-1. First install dependencies – pip install selenium requests pandas
+1. pip install -r requirements.txt
 2. Run the script – python rajasthan_judgments.py
 
 
